@@ -1,0 +1,166 @@
+
+    #profile .dropdown-menu {
+        position: absolute;
+        left: -20px;
+        text-align: center;
+    }
+    .statevise{
+        width: 39%;
+    }
+    .listofstate h2{
+        text-transform: capitalize;
+        font: 21px/30px var(--medium-font);
+    }
+    .padz{
+        padding: 0;
+    }
+    .trackpage{
+        display: flex;
+        align-items: flex-start;
+        justify-content: flex-start;
+    }
+    .listofstate{
+        margin: 10px;
+        padding: 10px;
+        border: 1px solid #dfdfdf;
+        border-radius: 2px;
+        width: auto;
+        height: Calc(100vh - 100px);
+        overflow: hidden;
+        overflow-y: scroll;
+    }
+    .box-field{
+        margin: 10px 0;
+        padding: 10px;
+        border: 1px solid #dfdfdf;
+        border-radius: 2px;
+    }
+    .box-field h4{
+        text-transform: capitalize;
+        font: 18px/30px var(--medium-font);
+    }
+    .orderval{
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        padding: 10px 0;
+    }
+    .orderval p{
+        text-transform: capitalize;
+        font: 16px var(--regular-font);
+        margin: 0;
+        color: #5d778d;
+        width: 220px;
+    }
+    .orderval h5{
+        text-transform: capitalize;
+        font: 16px var(--medium-font);
+        margin: 0;
+    }
+    .orderval p span{
+        font-weight: 600;
+        text-align: center;
+        float: right;
+        width: 40px;
+        color: #000;
+    }
+    .mapapikeys{
+        margin: 10px;
+        padding: 0;
+        width: 59%;
+        height: auto;
+    }
+    .dateflex{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        border: 1px solid #dfdfdf;
+        margin-bottom: 10px;
+    }
+    .dateval {
+        display: flex;
+        align-items: center;
+        padding: 10px;
+        justify-content: space-around;
+    }
+    .dateval p{
+        text-transform: capitalize;
+        font: 16px/30px var(--regular-font);
+        margin: 0;
+    }
+    .dateval p span{
+        font-weight: 600;
+        text-align: center;
+        float: right;
+        width: 20px;
+    }
+    .dateval h5{
+        text-transform: capitalize;
+        font: 16px/30px var(--medium-font);
+        margin: 0;
+    }
+    #map-canvas {
+        width: 100%;
+        height: 600px;
+        border: 1px solid #dfdfdf;
+    }
+    #map-canvas-left,
+    #map-canvas-right {
+        height: 250px;
+        width: 550px;                                                                                                                                
+    }
+    #iw_container .iw_title {
+        font-size: 16px;
+        font-weight: bold;
+    }
+    .iw_content {
+        padding: 15px 15px 15px 0;
+    }
+    .infoimage {
+        display: block;
+    }
+    .detailofdealer{
+        margin: 10px;
+        padding: 10px;
+        border: 1px solid #dfdfdf;
+        border-radius: 2px;
+        width: auto;
+        height: 500px;
+        overflow-y: scroll;
+    }
+    .detailofdealer h2 {
+        text-transform: capitalize;
+        font: 21px/30px var(--medium-font);
+    }
+    .delearlist ul li {
+        text-transform: capitalize;
+        font: 18px/30px var(--medium-font);
+        padding: 10px 5px;
+        margin: 5px 0;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        cursor: pointer;
+    }
+    .delearlist ul li:hover {
+        background-color: #5d778d;
+    }
+    .viewarrow {
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+    }
+    .dealerdetail{
+        margin: 10px;
+        padding: 10px;
+        border: 1px solid #dfdfdf;
+        border-radius: 2px;
+        width: auto;
+        min-height: 300px;
+
+    }
+    .dealerdetail h2{
+    text-transform: capitalize;
+    font: 21px/30px var(--medium-font);
+    }
+
